@@ -40,7 +40,7 @@ In this project, we implement a black-box Membership Inference Attack (MIA) on a
 
 ```
 data/
-    raw/whitequality-white.csv
+    raw/winequality-white.csv
     processed/
 results/
     runs/
@@ -85,7 +85,7 @@ python -m src.mia_regression.cli.run_train_target_baseline \
 python -m src.mia_regression.cli.run_build_attack_dataset_blackbox \
   --splits data/processed/processed_splits.npz \
   --target_model results/runs/<timestamp>/target_model.joblib \
-  --outdir data/processed
+  --out data/processed/attack_dataset_regression.npz
 ```
 
 ### 4) Attack the target
